@@ -1,0 +1,136 @@
+{
+  "profiles": [
+  {
+    "userId": 5,
+    "username": "",
+    "passwordHash": "6142509188972423790",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 1,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 01:03:49",
+    "lastLogin": "2026-03-07 01:03:49"
+  },
+  {
+    "userId": 6,
+    "username": "22",
+    "passwordHash": "6142509188972423790",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 1,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 01:09:26",
+    "lastLogin": "2026-03-07 01:09:26"
+  },
+  {
+    "userId": 8,
+    "username": "24423",
+    "passwordHash": "2075006967858892432",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 1,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 20:44:08",
+    "lastLogin": "2026-03-07 20:44:08"
+  },
+  {
+    "userId": 10,
+    "username": "33435",
+    "passwordHash": "5100732530023194875",
+    "skillLevel": 0,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 0,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 23:11:23",
+    "lastLogin": "2026-03-07 23:11:23"
+  },
+  {
+    "userId": 7,
+    "username": "344322",
+    "passwordHash": "4211329061217978939",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 2,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 20:36:49",
+    "lastLogin": "2026-03-07 20:36:49"
+  },
+  {
+    "userId": 11,
+    "username": "dgrbggh",
+    "passwordHash": "8058029718363731006",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 1,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-08 00:20:05",
+    "lastLogin": "2026-03-08 00:20:05"
+  },
+  {
+    "userId": 9,
+    "username": "esit",
+    "passwordHash": "7219378506168629961",
+    "skillLevel": 0,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 0,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 21:53:35",
+    "lastLogin": "2026-03-07 21:53:35"
+  },
+  {
+    "userId": 4,
+    "username": "exit",
+    "passwordHash": "16711936661946036647",
+    "skillLevel": 0,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 0,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 00:49:31",
+    "lastLogin": "2026-03-07 00:49:31"
+  },
+  {
+    "userId": 3,
+    "username": "sheeya",
+    "passwordHash": "6311542772986351435",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 1,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-07 00:42:34",
+    "lastLogin": "2026-03-07 00:42:34"
+  },
+  {
+    "userId": 1,
+    "username": "shreya",
+    "passwordHash": "12766138964012945853",
+    "skillLevel": 2,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 1,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-06 16:10:24",
+    "lastLogin": "2026-03-06 16:10:24"
+  },
+  {
+    "userId": 2,
+    "username": "shreya guha",
+    "passwordHash": "12766138964012945853",
+    "skillLevel": 0,
+    "totalSessions": 0,
+    "totalHintsUsed": 0,
+    "totalProblemsAttempted": 0,
+    "totalProblemsSolved": 0,
+    "createdAt": "2026-03-06 18:54:27",
+    "lastLogin": "2026-03-06 18:54:27"
+  }
+  ]
+}
